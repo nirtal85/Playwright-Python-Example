@@ -1,6 +1,6 @@
 [dependency-groups]
 dev = [
-  "ruff==0.17.4",
+  "ruff==0.17.6",
   "pre-commit==4.7.0",
   "pytest-flakiness==1.2.0",
 ]
@@ -8,8 +8,8 @@ dev = [
 [project]
 dependencies = [
   "allure-pytest==2.16.2",
-  "axe-playwright-python==0.1.8",
-  "playwright==1.64.1",
+  "axe-playwright-python==0.1.10",
+  "playwright==1.65.2",
   "pytest==9.2.0",
   "pytest-base-url==2.1.0",
   "pytest-playwright==0.10.0",
