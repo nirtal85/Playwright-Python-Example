@@ -28,7 +28,6 @@
   "pre-commit": {
     "enabled": true
   },
-  "schedule": [
-    "monthly"
-  ]
+  "timezone": "Asia/Jerusalem",
+  "schedule": ["* * 1-3 * *"]
 }
