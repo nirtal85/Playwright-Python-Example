@@ -9,7 +9,7 @@ dev = [
 dependencies = [
   "allure-pytest==2.16.2",
   "axe-playwright-python==0.1.10",
-  "playwright==1.65.2",
+  "playwright==1.65.3",
   "pytest==9.2.0",
   "pytest-base-url==2.1.0",
   "pytest-playwright==0.10.0",
